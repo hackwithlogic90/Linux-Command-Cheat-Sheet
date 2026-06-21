@@ -1,0 +1,141 @@
+*******************************************************************
+File & Directory Commands
+*******************************************************************
+| Command                 | Description                           |
+| ----------------------- | ------------------------------------- |
+| `pwd`                   | Display current working directory     |
+| `ls`                    | List files and directories            |
+| `ls -la`                | List all files including hidden files |
+| `cd directory`          | Change directory                      |
+| `cd ..`                 | Move to parent directory              |
+| `cd ~`                  | Go to home directory                  |
+| `mkdir directory`       | Create a new directory                |
+| `rmdir directory`       | Remove an empty directory             |
+| `rm file`               | Remove a file                         |
+| `rm -r directory`       | Remove a directory and its contents   |
+| `cp source destination` | Copy files or directories             |
+| `mv source destination` | Move or rename files/directories      |
+| `touch file.txt`        | Create an empty file                  |
+*******************************************************************
+File Viewing and Editing
+*******************************************************
+| Command           | Description                     |
+| ----------------- | ------------------------------- |
+| `cat file.txt`    | Display file contents           |
+| `less file.txt`   | View file page by page          |
+| `more file.txt`   | View file one screen at a time  |
+| `head file.txt`   | Show first 10 lines             |
+| `tail file.txt`   | Show last 10 lines              |
+| `tail -f logfile` | Monitor a log file in real time |
+| `nano file.txt`   | Edit a file using Nano editor   |
+| `vim file.txt`    | Edit a file using Vim editor    |
+*******************************************************
+Search Commands
+*********************************************************************
+| Command                 | Description                             |
+| ----------------------- | --------------------------------------- |
+| `find / -name file.txt` | Search for files                        |
+| `locate file.txt`       | Quickly find files                      |
+| `grep "text" file.txt`  | Search for text inside a file           |
+| `which command`         | Show command location                   |
+| `whereis command`       | Locate binary, source, and manual pages |
+*********************************************************************
+User Management commands
+*************************************************************
+| Command            | Description                          |
+| ------------------ | ------------------------------------ |
+| `whoami`           | Display current username             |
+| `id`               | Show user and group IDs              |
+| `adduser username` | Create a new user                    |
+| `passwd username`  | Change user password                 |
+| `su username`      | Switch user                          |
+| `sudo command`     | Run command with elevated privileges |
+*************************************************************
+Permissions commands 
+*****************************************************
+| Command                | Description              |
+| ---------------------- | ------------------------ |
+| `chmod 755 file`       | Change file permissions  |
+| `chmod +x script.sh`   | Make a file executable   |
+| `chown user:user file` | Change file owner        |
+| `chgrp group file`     | Change group ownership   |
+| `umask`                | Show default permissions |
+*****************************************************
+Process Management
+************************************************************
+| Command           | Description                          |
+| ----------------- | ------------------------------------ |
+| `ps aux`          | List running processes               |
+| `top`             | Display active processes             |
+| `htop`            | Interactive process viewer           |
+| `kill PID`        | Terminate a process by PID           |
+| `killall process` | Kill all processes by name           |
+| `jobs`            | Show background jobs                 |
+| `bg`              | Resume a job in background           |
+| `fg`              | Bring a background job to foreground |
+************************************************************
+Networking Commands
+***********************************************************
+| Command               | Description                     |
+| --------------------- | ------------------------------- |
+| `ifconfig`            | Display network interfaces      |
+| `ip a`                | Show IP addresses               |
+| `ping host`           | Test network connectivity       |
+| `netstat -tulnp`      | Show open ports and connections |
+| `ss -tulnp`           | Display socket statistics       |
+| `traceroute host`     | Trace packet route              |
+| `nslookup domain.com` | Query DNS records               |
+| `dig domain.com`      | Retrieve DNS information        |
+| `arp -a`              | Display ARP table               |
+***********************************************************
+Remote Access commands 
+**********************************************************************
+| Command                        | Description                       |
+| ------------------------------ | --------------------------------- |
+| `ssh user@host`                | Connect to a remote host          |
+| `scp file user@host:/path`     | Securely copy files               |
+| `sftp user@host`               | Secure file transfer session      |
+| `rsync -av source destination` | Synchronize files and directories |
+**********************************************************************
+Disk and Storage Management
+**************************************************
+| Command            | Description               |
+| ------------------ | ------------------------- |
+| `df -h`            | Show disk space usage     |
+| `du -sh directory` | Display directory size    |
+| `mount`            | Show mounted file systems |
+| `fdisk -l`         | List disk partitions      |
+| `lsblk`            | List block devices        |
+**************************************************
+Compression and Archiving
+********************************************************
+| Command                       | Description          |
+| ----------------------------- | -------------------- |
+| `zip archive.zip file`        | Create a ZIP archive |
+| `unzip archive.zip`           | Extract ZIP archive  |
+| `tar -cvf archive.tar folder` | Create TAR archive   |
+| `tar -xvf archive.tar`        | Extract TAR archive  |
+| `gzip file`                   | Compress a file      |
+| `gunzip file.gz`              | Decompress a file    |
+********************************************************
+Package Management (Debian/Ubuntu/Kali) commands 
+************************************************************
+| Command                    | Description                 |
+| -------------------------- | --------------------------- |
+| `sudo apt update`          | Update package lists        |
+| `sudo apt upgrade`         | Upgrade installed packages  |
+| `sudo apt install package` | Install a package           |
+| `sudo apt remove package`  | Remove a package            |
+| `sudo apt autoremove`      | Remove unnecessary packages |
+************************************************************
+System Information commands 
+*******************************************
+| Command    | Description                |
+| ---------- | -------------------------- |
+| `uname -a` | Display system information |
+| `hostname` | Show system hostname       |
+| `uptime`   | Show system uptime         |
+| `free -h`  | Display memory usage       |
+| `history`  | Show command history       |
+| `clear`    | Clear terminal screen      |
+*******************************************
